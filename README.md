@@ -4,7 +4,7 @@ An AI-powered Security Operations Center (SOC) dashboard that analyzes security 
 
 ## 🚀 Live Demo
 
-🔗 **Deployment:https://threatguardai-dnpqgesoq95z88xp95tuub.streamlit.app/
+🔗 **Live Deployment:** https://threatguardai-dnpqgesoq95z88xp95tuub.streamlit.app/
 
 ---
 
@@ -143,11 +143,8 @@ matplotlib
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/toobaliscious/ThreatGuard_AI
-```
-
-```bash
-cd threatguard-ai
+git clone https://github.com/toobaliscious/ThreatGuard_AI.git
+cd ThreatGuard_AI
 ```
 
 ### 2. Install Dependencies
@@ -165,6 +162,8 @@ streamlit run app.py
 ---
 
 ## 📁 Expected Log Format
+
+A ready-to-upload synthetic sample dataset is included at `samples/sample_security_logs.csv`.
 
 Example CSV:
 
